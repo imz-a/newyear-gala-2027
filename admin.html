@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081226">
+  <meta name="robots" content="noindex,nofollow">
+  <title>筹备组后台 · 2027 元旦联欢会</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/admin.css">
+</head>
+<body class="admin-body">
+<a class="skip-link" href="#adminMain">跳到主要内容</a>
+
+<div class="admin-login" id="loginView">
+  <section class="login-showcase" aria-label="活动主视觉">
+    <img class="login-bg" src="assets/hero-gala.webp" alt="">
+    <div class="showcase-top">
+      <a class="brand" href="./" aria-label="返回报名主页">
+        <span class="brand-mark"><svg class="icon"><use href="assets/icons.svg#i-star"></use></svg></span>
+        <span class="brand-text"><strong>2027 元旦联欢会</strong><small>NEW YEAR GALA</small></span>
+      </a>
+    </div>
+    <div class="showcase-copy">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>ADMIN CONSOLE · 2027</p>
+      <h1>把每一份<br>热爱，接住。</h1>
+      <p>节目报名、创意点子、活动设置，都收在这一张筹备台。</p>
+    </div>
+    <div class="showcase-foot"><span>2027 元旦联欢会 · 筹备组</span><span>仅限筹备组使用</span></div>
+  </section>
+  <section class="login-panel">
+    <a class="login-back" href="./"><svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg>返回报名主页</a>
+    <div class="login-card">
+      <p class="login-kicker">ADMIN LOGIN</p>
+      <h2>筹备组后台</h2>
+      <p class="login-sub">输入管理员账号和密码，查看节目报名与创意征集。</p>
+      <form id="loginForm" novalidate>
+        <div class="login-field">
+          <label for="loginUsername">管理员账号</label>
+          <input id="loginUsername" name="username" type="text" value="admin" maxlength="30" autocomplete="username" spellcheck="false">
+        </div>
+        <div class="login-field">
+          <div class="label-row">
+            <label for="loginPassword">密码</label>
+            <button class="link-btn" type="button" id="togglePassword">显示密码</button>
+          </div>
+          <input id="loginPassword" name="password" type="password" maxlength="72" autocomplete="current-password" placeholder="输入管理员密码">
+        </div>
+        <div class="login-error" id="loginError" role="alert" aria-live="assertive"></div>
+        <button class="btn btn-primary btn-block login-submit" id="loginSubmit" type="submit">
+          <span>进入后台</span><svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg>
+        </button>
+      </form>
+      <p class="login-tip"><svg class="icon"><use href="assets/icons.svg#i-lock"></use></svg>登录状态保留 12 小时，请勿在公用设备上保持登录。</p>
+    </div>
+  </section>
+</div>
+<div class="admin-app" id="appView" hidden>
+  <header class="admin-topbar">
+    <div class="admin-topbar-inner">
+      <a class="brand admin-brand" href="./" aria-label="返回报名主页">
+        <span class="brand-mark"><svg class="icon"><use href="assets/icons.svg#i-star"></use></svg></span>
+        <span class="brand-text"><strong>元旦联欢会</strong><small>PREP DESK</small></span>
+      </a>
+      <div class="top-actions">
+        <a class="admin-btn" href="./" target="_blank" rel="noopener">查看前台<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></a>
+        <button class="admin-btn" id="copyNoticeBtn" type="button"><svg class="icon"><use href="assets/icons.svg#i-copy"></use></svg>复制征集文案</button>
+        <button class="admin-btn admin-btn-ghost" id="logoutBtn" type="button"><svg class="icon"><use href="assets/icons.svg#i-logout"></use></svg>退出</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-shell" id="adminMain">
+    <section class="admin-hero">
+      <div>
+        <p class="admin-kicker">ADMIN DASHBOARD · 2027</p>
+        <h1>联欢会筹备台</h1>
+        <p class="sync-line"><span class="pulse-dot"></span><span id="syncText">正在读取最新数据...</span></p>
+      </div>
+      <button class="admin-tool-btn" id="refreshBtn" type="button"><svg class="icon"><use href="assets/icons.svg#i-refresh"></use></svg>刷新数据</button>
+    </section>
+
+    <section class="stat-grid" aria-label="数据概览">
+      <article class="stat-card accent-red">
+        <span class="stat-icon"><svg class="icon"><use href="assets/icons.svg#i-mic"></use></svg></span>
+        <div><p>节目报名</p><strong id="statRegTotal">0</strong><small id="statRegSub">待确认 0 个</small></div>
+      </article>
+      <article class="stat-card accent-green">
+        <span class="stat-icon"><svg class="icon"><use href="assets/icons.svg#i-check"></use></svg></span>
+        <div><p>已入选节目</p><strong id="statRegAccepted">0</strong><small>同意公开的会亮相主页</small></div>
+      </article>
+      <article class="stat-card accent-gold">
+        <span class="stat-icon"><svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg></span>
+        <div><p>创意征集</p><strong id="statIdeaTotal">0</strong><small id="statIdeaSub">新点子 0 条</small></div>
+      </article>
+      <article class="stat-card accent-ink">
+        <span class="stat-icon"><svg class="icon"><use href="assets/icons.svg#i-spark"></use></svg></span>
+        <div><p>已采纳创意</p><strong id="statIdeaAdopted">0</strong><small>同意公开的会贴上创意墙</small></div>
+      </article>
+    </section>
+    <nav class="admin-tabs" role="tablist" aria-label="后台模块">
+      <button class="admin-tab is-active" id="tabBtnPrograms" data-view="programs" type="button" role="tab" aria-selected="true" aria-controls="viewPrograms">节目报名<span class="admin-tab-count" id="tabCountPrograms">0</span></button>
+      <button class="admin-tab" id="tabBtnIdeas" data-view="ideas" type="button" role="tab" aria-selected="false" aria-controls="viewIdeas">创意征集<span class="admin-tab-count" id="tabCountIdeas">0</span></button>
+      <button class="admin-tab" id="tabBtnSettings" data-view="settings" type="button" role="tab" aria-selected="false" aria-controls="viewSettings">活动设置</button>
+    </nav>
+
+    <section class="admin-view" id="viewPrograms" role="tabpanel" aria-labelledby="tabBtnPrograms">
+      <div class="toolbar">
+        <div class="search-box">
+          <svg class="icon"><use href="assets/icons.svg#i-search"></use></svg>
+          <input id="searchPrograms" type="search" placeholder="搜索姓名、节目名、类型..." aria-label="搜索节目报名">
+        </div>
+        <select class="filter-select" id="filterPrograms" aria-label="按状态筛选">
+          <option value="all">全部状态</option>
+          <option value="pending">待确认</option>
+          <option value="accepted">已入选</option>
+          <option value="backup">备选</option>
+          <option value="declined">暂不安排</option>
+        </select>
+        <button class="admin-tool-btn" id="exportPrograms" type="button"><svg class="icon"><use href="assets/icons.svg#i-download"></use></svg>导出 CSV</button>
+      </div>
+      <div class="record-list" id="programList" aria-live="polite"></div>
+    </section>
+
+    <section class="admin-view" id="viewIdeas" role="tabpanel" aria-labelledby="tabBtnIdeas" hidden>
+      <div class="toolbar">
+        <div class="search-box">
+          <svg class="icon"><use href="assets/icons.svg#i-search"></use></svg>
+          <input id="searchIdeas" type="search" placeholder="搜索标题、内容、类型..." aria-label="搜索创意征集">
+        </div>
+        <select class="filter-select" id="filterIdeas" aria-label="按状态筛选">
+          <option value="all">全部状态</option>
+          <option value="new">新点子</option>
+          <option value="reviewing">考虑中</option>
+          <option value="adopted">已采纳</option>
+          <option value="archived">已存档</option>
+        </select>
+        <button class="admin-tool-btn" id="exportIdeas" type="button"><svg class="icon"><use href="assets/icons.svg#i-download"></use></svg>导出 CSV</button>
+      </div>
+      <div class="record-list" id="ideaList" aria-live="polite"></div>
+    </section>
+    <section class="admin-view" id="viewSettings" role="tabpanel" aria-labelledby="tabBtnSettings" hidden>
+      <div class="settings-grid">
+        <div class="settings-card">
+          <h2>前台展示设置</h2>
+          <p class="settings-sub">这里的内容会显示在报名主页上，保存后刷新前台即可看到。</p>
+          <form id="settingsForm" novalidate>
+            <div class="admin-field">
+              <label for="settingName">活动名称 <b>*</b></label>
+              <input id="settingName" class="admin-input" type="text" maxlength="60">
+            </div>
+            <div class="admin-field">
+              <label for="settingTagline">主标语 <b>*</b></label>
+              <input id="settingTagline" class="admin-input" type="text" maxlength="70">
+            </div>
+            <div class="admin-field">
+              <label for="settingInfo">时间地点说明 <b>*</b></label>
+              <input id="settingInfo" class="admin-input" type="text" maxlength="100">
+              <small>还没确定就写「时间、地点以班级通知为准」，不要编造。</small>
+            </div>
+            <div class="admin-field">
+              <label for="settingDeadline">进度提示 <b>*</b></label>
+              <input id="settingDeadline" class="admin-input" type="text" maxlength="60">
+            </div>
+            <div class="admin-alert" id="settingsAlert" role="alert"></div>
+            <button class="btn btn-primary" id="settingsSubmit" type="submit">保存展示设置<svg class="icon"><use href="assets/icons.svg#i-check"></use></svg></button>
+          </form>
+        </div>
+        <div class="settings-col">
+          <div class="settings-card">
+            <h2>修改管理员密码</h2>
+            <p class="settings-sub">为了后台安全，第一次登录后请立即换掉初始密码。</p>
+            <form id="passwordForm" novalidate>
+              <div class="admin-field">
+                <label for="oldPassword">当前密码</label>
+                <input id="oldPassword" class="admin-input" type="password" maxlength="72" autocomplete="current-password">
+              </div>
+              <div class="admin-field">
+                <label for="newPassword">新密码 <small>8-64 位</small></label>
+                <input id="newPassword" class="admin-input" type="password" maxlength="64" autocomplete="new-password">
+              </div>
+              <div class="admin-field">
+                <label for="confirmPassword">再输一次新密码</label>
+                <input id="confirmPassword" class="admin-input" type="password" maxlength="64" autocomplete="new-password">
+              </div>
+              <div class="admin-alert" id="passwordAlert" role="alert"></div>
+              <button class="btn btn-outline-dark" id="passwordSubmit" type="submit">更新密码</button>
+            </form>
+          </div>
+          <div class="settings-card admin-help">
+            <h3>使用小提示</h3>
+            <ul>
+              <li>只有标为「已入选」且同意公开的节目，才会出现在主页「节目预告」；不同意的只留在后台。</li>
+              <li>只有标为「已采纳」且同意公开的创意，才会贴上主页「创意精选」，且不展示昵称。</li>
+              <li>点顶部「复制征集文案」，可直接把带链接的通知发到班级群。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<dialog class="confirm-dialog" id="confirmDialog" aria-labelledby="confirmTitle">
+  <form method="dialog" class="confirm-box">
+    <span class="confirm-icon"><svg class="icon"><use href="assets/icons.svg#i-trash"></use></svg></span>
+    <h3 id="confirmTitle">确认删除这条记录？</h3>
+    <p id="confirmText">删除后无法恢复，请确认。</p>
+    <div class="confirm-actions">
+      <button class="btn btn-outline-dark" value="cancel" type="submit">先不删</button>
+      <button class="btn btn-danger" value="confirm" type="submit">确认删除</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<script src="assets/cloud-config.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>
