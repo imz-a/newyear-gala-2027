@@ -622,6 +622,10 @@
     });
   }
   function initHome() {
+    var shareMatch = window.location.search.match(/[?&]sharecode=([^&#]+)/);
+    if (shareMatch) {
+      try { window.localStorage.setItem('gala_sharecode', shareMatch[1]); } catch (err) {}
+    }
     applySettings(SETTINGS_FALLBACK);
     initHeader();
     initReveal();
