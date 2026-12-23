@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081226">
+  <meta name="description" content="2027 元旦联欢会节目报名与创意征集通道。报名一个节目，或一键提交一个好玩的活动点子。">
+  <title>2027 元旦联欢会 · 节目报名与创意征集</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/hero-gala.webp">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="assets/home.css">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="home" id="top">
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap nav-shell">
+    <a class="brand" href="#top" aria-label="元旦联欢会首页">
+      <span class="brand-mark"><svg class="icon"><use href="assets/icons.svg#i-star"></use></svg></span>
+      <span class="brand-text"><strong>2027 元旦联欢会</strong><small>NEW YEAR GALA</small></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#join" data-tab-link="signup">节目报名</a>
+      <a href="#join" data-tab-link="idea">创意征集</a>
+      <a href="#lineup">节目预告</a>
+      <a href="#guide">参与指南</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-admin" href="admin.html"><svg class="icon"><use href="assets/icons.svg#i-lock"></use></svg>管理后台</a>
+      <a class="btn btn-primary btn-sm" href="#join" data-tab-link="signup">我要报名</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/hero-gala.webp" alt="" width="1800" height="1029" fetchpriority="high">
+    </div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="eyebrow-dot"></span>HAPPY NEW YEAR · 2027</p>
+        <h1 class="hero-title reveal" id="heroTitle">
+          <span>把新年的</span>
+          <span>第一束光，</span>
+          <span class="hero-accent">交给舞台。</span>
+        </h1>
+        <p class="hero-event reveal" id="heroEventName">高三（10）班 · 2027 元旦联欢会</p>
+        <p class="hero-lede reveal">舞台已经亮灯，就等你的名字。报名一个节目，或丢来一个好玩的想法——今年的联欢会，由我们一起导演。</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary btn-lg" href="#join" data-tab-link="signup">报名节目<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></a>
+          <a class="btn btn-glass btn-lg" href="#join" data-tab-link="idea"><svg class="icon"><use href="assets/icons.svg#i-spark"></use></svg>一键提创意</a>
+        </div>
+        <div class="hero-meta reveal">
+          <div class="meta-item">
+            <span class="meta-label">活动安排</span>
+            <span class="meta-value" id="heroEventInfo">时间、地点以班级通知为准</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">当前进度</span>
+            <span class="meta-value"><span class="pulse-dot"></span><span id="heroDeadline">节目报名与创意征集进行中</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <span class="float-chip chip-one">灯光已就位</span>
+        <span class="float-chip chip-two">话筒已就位</span>
+        <span class="float-chip chip-three">就差你了</span>
+        <div class="stage-pass">
+          <div class="pass-head"><span>NEW YEAR GALA</span><span>NO. 2027</span></div>
+          <p class="pass-kicker">2027 新年入场券</p>
+          <h2 class="pass-title">把热爱，带上舞台</h2>
+          <div class="pass-rule"></div>
+          <div class="pass-grid">
+            <div><small>场次</small><strong>2027 新年版</strong></div>
+            <div><small>席位</small><strong>班级舞台</strong></div>
+          </div>
+          <div class="pass-barcode"></div>
+          <p class="pass-foot">凭热爱入场 · 不设门槛</p>
+        </div>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>节目报名</span><i>✦</i><span>创意征集</span><i>✦</i><span>互动游戏</span><i>✦</i><span>活动形式</span><i>✦</i><span>主持搭档</span><i>✦</i><span>舞台布置</span><i>✦</i><span>新年惊喜</span><i>✦</i>
+        <span>节目报名</span><i>✦</i><span>创意征集</span><i>✦</i><span>互动游戏</span><i>✦</i><span>活动形式</span><i>✦</i><span>主持搭档</span><i>✦</i><span>舞台布置</span><i>✦</i><span>新年惊喜</span><i>✦</i>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ways-section" aria-labelledby="waysTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-kicker"><span>01</span> 参与方式</p>
+        <h2 class="section-title" id="waysTitle">两种方式，<br>一起点亮这场联欢。</h2>
+        <p class="section-lede">不用是舞台老手，也不用想出完美方案。一个有料的节目，或一个好玩的小点子，都算数。</p>
+      </div>
+
+      <div class="ways-grid">
+        <article class="way-card way-signup reveal">
+          <div class="way-top">
+            <span class="way-icon"><svg class="icon"><use href="assets/icons.svg#i-mic"></use></svg></span>
+            <span class="way-num">01</span>
+          </div>
+          <div>
+            <span class="way-tagline">给有才艺的你</span>
+            <h3>节目报名</h3>
+            <p>唱歌、跳舞、乐器、小品、魔术，或者拉上同桌整点新活。一个人可以，组队也欢迎。</p>
+            <div class="way-tags"><span>个人 / 组合均可</span><span>1–30 人</span><span>3 分钟填完</span></div>
+            <a class="way-cta" href="#join" data-tab-link="signup">去报名节目<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></a>
+          </div>
+        </article>
+
+        <article class="way-card way-idea reveal">
+          <div class="way-top">
+            <span class="way-icon"><svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg></span>
+            <span class="way-num">02</span>
+          </div>
+          <div>
+            <span class="way-tagline">给有想法的你</span>
+            <h3>创意征集 <em>一键采集</em></h3>
+            <p>不用上台也能当导演。提名一个小游戏、一个活动环节，或者你心里想要的联欢会样子。</p>
+            <div class="way-tags"><span>可以匿名</span><span>互动游戏</span><span>活动环节</span></div>
+            <a class="way-cta" href="#join" data-tab-link="idea">一键提创意<svg class="icon"><use href="assets/icons.svg#i-spark"></use></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section join-section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="section-kicker"><span>02</span> 现在就开始</p>
+        <h2 class="section-title" id="joinTitle">把你的名字，写进新年。</h2>
+        <p class="section-lede">无需注册登录，填完就能提交。节目报名和创意征集都在这里，选一个开始吧。</p>
+      </div>
+
+      <div class="join-layout">
+        <div class="form-card reveal">
+          <div class="form-tabs" role="tablist" aria-label="选择参与方式">
+            <button class="form-tab is-active" type="button" role="tab" id="tab-signup" aria-controls="panel-signup" aria-selected="true" data-tab="signup">
+              <svg class="icon"><use href="assets/icons.svg#i-mic"></use></svg>节目报名
+            </button>
+            <button class="form-tab" type="button" role="tab" id="tab-idea" aria-controls="panel-idea" aria-selected="false" data-tab="idea">
+              <svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg>创意征集<span class="tab-badge">一键采集</span>
+            </button>
+          </div>
+
+          <div class="tab-panel" id="panel-signup" role="tabpanel" aria-labelledby="tab-signup">
+            <form id="signupForm" novalidate>
+              <div class="form-section">
+                <h3 class="form-section-title"><span class="step-pill">1</span>先认识一下你</h3>
+                <div class="field-grid">
+                  <div class="field">
+                    <label for="signupName">你的姓名 <b>*</b></label>
+                    <input id="signupName" name="student_name" type="text" maxlength="30" autocomplete="name" placeholder="怎么称呼你？">
+                  </div>
+                  <div class="field">
+                    <label for="signupPerformers">表演人数 <b>*</b></label>
+                    <div class="input-suffix">
+                      <input id="signupPerformers" name="performers" type="number" min="1" max="30" step="1" value="1" inputmode="numeric">
+                      <span>人</span>
+                    </div>
+                  </div>
+                </div>
+                <fieldset class="field field-full">
+                  <legend>节目类型 <b>*</b></legend>
+                  <div class="chip-grid" id="signupCategory">
+                    <label class="choice-chip"><input type="radio" name="category" value="声乐"><span>声乐</span></label>
+                    <label class="choice-chip"><input type="radio" name="category" value="舞蹈"><span>舞蹈</span></label>
+                    <label class="choice-chip"><input type="radio" name="category" value="器乐"><span>器乐</span></label>
+                    <label class="choice-chip"><input type="radio" name="category" value="语言类"><span>语言类</span></label>
+                    <label class="choice-chip"><input type="radio" name="category" value="魔术杂技"><span>魔术杂技</span></label>
+                    <label class="choice-chip"><input type="radio" name="category" value="创意表演"><span>创意表演</span></label>
+                    <label class="choice-chip"><input type="radio" name="category" value="其他"><span>其他</span></label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title"><span class="step-pill">2</span>说说你的节目</h3>
+                <div class="field-grid">
+                  <div class="field field-wide">
+                    <label for="signupProgram">节目名称 <b>*</b></label>
+                    <input id="signupProgram" name="program_name" type="text" maxlength="80" placeholder="例如：《晴天》吉他弹唱">
+                  </div>
+                  <div class="field">
+                    <label for="signupDuration">预计时长 <small>选填</small></label>
+                    <div class="input-suffix">
+                      <input id="signupDuration" name="duration_min" type="number" min="1" max="30" step="1" placeholder="约" inputmode="numeric">
+                      <span>分钟</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="signupIntro">节目简介 <small>选填</small></label>
+                  <textarea id="signupIntro" name="intro" maxlength="300" rows="3" placeholder="一句话介绍节目亮点，或者说说需要几位搭档？"></textarea>
+                  <span class="counter" data-counter-for="signupIntro">0 / 300</span>
+                </div>
+                <div class="field">
+                  <label for="signupNeeds">伴奏 / 道具 / 设备需求 <small>选填</small></label>
+                  <textarea id="signupNeeds" name="needs" maxlength="200" rows="2" placeholder="例如：需要一把木吉他、手机连蓝牙放伴奏"></textarea>
+                  <span class="counter" data-counter-for="signupNeeds">0 / 200</span>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title"><span class="step-pill">3</span>最后确认一下</h3>
+                <div class="field">
+                  <label for="signupContact">联系方式 <small>选填 · 仅筹备组可见</small></label>
+                  <input id="signupContact" name="contact" type="text" maxlength="60" placeholder="微信号或手机号，方便确认伴奏与彩排">
+                </div>
+                <label class="check-row">
+                  <input id="signupPublic" type="checkbox" checked>
+                  <span class="check-ui"></span>
+                  <span>如果节目入选，同意节目名称、类型、表演者姓名和简介展示在主页「节目预告」中。<em>联系方式永远不会公开展示。</em></span>
+                </label>
+                <div class="form-alert" id="signupAlert" role="alert"></div>
+                <div class="form-submit-row">
+                  <button class="btn btn-submit btn-signup" id="signupSubmit" type="submit">
+                    <span>提交节目报名</span><svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg>
+                  </button>
+                  <span class="submit-note"><svg class="icon"><use href="assets/icons.svg#i-lock"></use></svg>信息仅用于本次联欢会筹备</span>
+                </div>
+              </div>
+            </form>
+
+            <div class="form-success" id="signupSuccess" hidden>
+              <div class="success-seal"><svg class="icon"><use href="assets/icons.svg#i-check"></use></svg></div>
+              <p class="success-kicker">SIGN-UP RECEIVED</p>
+              <h3>节目报名已收到！</h3>
+              <p class="success-text">你的节目已经放进筹备组的待确认清单，入选后会在主页「节目预告」里亮相。</p>
+              <div class="receipt">
+                <div><span>表演者</span><strong id="successSignupName">—</strong></div>
+                <div><span>节目名称</span><strong id="successSignupProgram">—</strong></div>
+                <div><span>节目类型</span><strong id="successSignupCategory">—</strong></div>
+                <div><span>报名编号</span><strong id="successSignupId">—</strong></div>
+              </div>
+              <div class="success-actions">
+                <button class="btn btn-outline-dark" type="button" id="signupAgain">再报一个节目</button>
+                <button class="btn btn-ghost-text" type="button" data-tab-link="idea">去提一个创意<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></button>
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" id="panel-idea" role="tabpanel" aria-labelledby="tab-idea" hidden>
+            <form id="ideaForm" novalidate>
+              <div class="form-section">
+                <h3 class="form-section-title"><span class="step-pill step-red">1</span>怎么称呼你</h3>
+                <div class="field">
+                  <label for="ideaNickname">昵称 <small>选填 · 不填就是“匿名同学”</small></label>
+                  <input id="ideaNickname" name="nickname" type="text" maxlength="20" placeholder="匿名同学">
+                </div>
+                <fieldset class="field field-full">
+                  <legend>创意类型 <b>*</b></legend>
+                  <div class="chip-grid chip-grid-idea" id="ideaCategory">
+                    <label class="choice-chip"><input type="radio" name="idea_category" value="互动游戏"><span>互动游戏</span></label>
+                    <label class="choice-chip"><input type="radio" name="idea_category" value="活动环节"><span>活动环节</span></label>
+                    <label class="choice-chip"><input type="radio" name="idea_category" value="节目创意"><span>节目创意</span></label>
+                    <label class="choice-chip"><input type="radio" name="idea_category" value="布置氛围"><span>布置氛围</span></label>
+                    <label class="choice-chip"><input type="radio" name="idea_category" value="其他"><span>其他</span></label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title"><span class="step-pill step-red">2</span>说说你的金点子</h3>
+                <div class="field">
+                  <label for="ideaTitle">创意标题 <b>*</b></label>
+                  <input id="ideaTitle" name="idea_title" type="text" maxlength="50" placeholder="一句话概括，比如：听歌猜曲大乱斗">
+                  <span class="counter" data-counter-for="ideaTitle">0 / 50</span>
+                </div>
+                <div class="field">
+                  <label for="ideaDetail">具体怎么玩 / 怎么做 <b>*</b></label>
+                  <textarea id="ideaDetail" name="idea_detail" maxlength="500" rows="6" placeholder="比如：放前奏让大家抢答歌名；分成小组计分；需要一位同学控音响……说清玩法和需要什么，更容易被采纳。"></textarea>
+                  <div class="field-foot">
+                    <span class="hint">不用写得很正式，敢想就值得被看见。</span>
+                    <span class="counter" data-counter-for="ideaDetail">0 / 500</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <h3 class="form-section-title"><span class="step-pill step-red">3</span>一键提交</h3>
+                <label class="check-row">
+                  <input id="ideaPublic" type="checkbox" checked>
+                  <span class="check-ui"></span>
+                  <span>如果创意被采纳，同意在不公开昵称的情况下展示在主页「创意精选」中。</span>
+                </label>
+                <div class="form-alert" id="ideaAlert" role="alert"></div>
+                <div class="form-submit-row">
+                  <button class="btn btn-submit btn-idea" id="ideaSubmit" type="submit">
+                    <span>一键提交创意</span><svg class="icon"><use href="assets/icons.svg#i-spark"></use></svg>
+                  </button>
+                  <span class="submit-note"><svg class="icon"><use href="assets/icons.svg#i-lock"></use></svg>可以匿名，不用留联系方式</span>
+                </div>
+              </div>
+            </form>
+
+            <div class="form-success" id="ideaSuccess" hidden>
+              <div class="success-seal seal-gold"><svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg></div>
+              <p class="success-kicker">IDEA DELIVERED</p>
+              <h3>金点子已送达！</h3>
+              <p class="success-text">你的创意已经收进筹备组的灵感箱。被采纳后，会在主页「创意精选」里看到它。</p>
+              <div class="receipt">
+                <div><span>创意类型</span><strong id="successIdeaCategory">—</strong></div>
+                <div><span>创意标题</span><strong id="successIdeaTitle">—</strong></div>
+                <div><span>提交编号</span><strong id="successIdeaId">—</strong></div>
+              </div>
+              <div class="success-actions">
+                <button class="btn btn-outline-dark" type="button" id="ideaAgain">再提一个创意</button>
+                <button class="btn btn-ghost-text" type="button" data-tab-link="signup">我也想报个节目<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></button>
+              </div>
+            </div>
+          </div>
+                </div>
+
+        <aside class="join-aside reveal" aria-label="参与提示">
+          <div class="aside-card progress-card">
+            <div class="progress-head">
+              <span class="progress-live"><i></i>舞台进度</span>
+              <span class="progress-tag">实时更新</span>
+            </div>
+            <div class="progress-grid">
+              <div><strong id="statRegs">0</strong><span>已收到节目</span></div>
+              <div><strong id="statPrograms">0</strong><span>节目预告上线</span></div>
+              <div><strong id="statIdeas">0</strong><span>已收集创意</span></div>
+              <div><strong id="statAdopted">0</strong><span>创意精选上线</span></div>
+            </div>
+            <p class="progress-foot">每一次提交，都会让这台联欢会更完整一点。</p>
+          </div>
+
+          <div class="aside-card tips-card">
+            <h4><svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg>报名前看一眼</h4>
+            <ul class="tips-list">
+              <li><span>1</span><p><strong>不用注册登录</strong>填好信息直接提交，后台会收到。</p></li>
+              <li><span>2</span><p><strong>个人、组队都可以</strong>组队只需填一位联系人的姓名，人数写实际人数。</p></li>
+              <li><span>3</span><p><strong>提交后等筹备组确认</strong>入选节目会出现在「节目预告」，需要修改请联系筹备组。</p></li>
+            </ul>
+          </div>
+
+          <div class="aside-card mini-cta">
+            <p>想拉同桌一起？</p>
+            <h4>组队上台，更热闹。</h4>
+            <button class="btn btn-primary btn-block" type="button" data-tab-link="signup">去填报名表<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+<section class="section lineup-section" id="lineup" aria-labelledby="lineupTitle">
+  <div class="wrap">
+    <div class="section-head split reveal">
+      <div>
+        <p class="section-kicker light"><span>03</span> 舞台预告</p>
+        <h2 class="section-title light" id="lineupTitle">节目预告 &amp; 创意精选</h2>
+      </div>
+      <p class="section-lede light">筹备组确认入选后，节目会在这里亮相；被采纳的金点子也会贴上墙。这里不展示联系方式，创意精选也不公开昵称。</p>
+    </div>
+
+    <div class="lineup-block reveal">
+      <div class="lineup-block-head">
+        <h3><span class="block-icon"><svg class="icon"><use href="assets/icons.svg#i-mic"></use></svg></span>节目预告</h3>
+        <span class="lineup-count" id="programLineupCount">等待第一个节目</span>
+      </div>
+      <div class="program-list" id="programList" aria-live="polite"></div>
+      <button class="lineup-more" id="programsMore" type="button" hidden>展开更多节目<svg class="icon"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+    </div>
+
+    <div class="lineup-block reveal">
+      <div class="lineup-block-head">
+        <h3><span class="block-icon gold"><svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg></span>创意精选</h3>
+        <span class="lineup-count" id="ideaWallCount">灵感正在酝酿</span>
+      </div>
+      <div class="ideas-wall" id="ideasWall" aria-live="polite"></div>
+      <button class="lineup-more" id="ideasMore" type="button" hidden>展开更多创意<svg class="icon"><use href="assets/icons.svg#i-chevron"></use></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="section guide-section" id="guide" aria-labelledby="guideTitle">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="section-kicker"><span>04</span> 参与指南</p>
+      <h2 class="section-title" id="guideTitle">三小步，把想法变成现场。</h2>
+      <p class="section-lede">不用把这件事想得很复杂。你负责敢想敢报，剩下的我们一起把它搬上舞台。</p>
+    </div>
+
+    <div class="guide-grid">
+      <article class="guide-card reveal">
+        <span class="guide-num">01</span>
+        <span class="guide-icon"><svg class="icon"><use href="assets/icons.svg#i-ticket"></use></svg></span>
+        <h3>选一个入口，填表</h3>
+        <p>有节目就走「节目报名」，有想法就走「创意征集」。不用注册账号，填完直接提交。</p>
+      </article>
+      <article class="guide-card reveal">
+        <span class="guide-num">02</span>
+        <span class="guide-icon"><svg class="icon"><use href="assets/icons.svg#i-clock"></use></svg></span>
+        <h3>等筹备组来确认</h3>
+        <p>筹备组会在后台看到每一份提交，核对伴奏、时长和场次，再确认节目是否入选或创意是否采纳。</p>
+      </article>
+      <article class="guide-card reveal">
+        <span class="guide-num">03</span>
+        <span class="guide-icon"><svg class="icon"><use href="assets/icons.svg#i-star"></use></svg></span>
+        <h3>一起把它变成现场</h3>
+        <p>入选节目亮相「节目预告」，采纳创意写进活动流程。接下来，就是把它热热闹闹地办出来。</p>
+      </article>
+    </div>
+
+    <div class="faq-layout">
+      <div class="faq-intro reveal">
+        <p class="section-kicker"><span>FAQ</span> 你可能还想问</p>
+        <h3>报名之前，<br>这些先说清楚。</h3>
+        <p>还有别的疑问？直接找筹备组同学问一声，不用不好意思。</p>
+      </div>
+      <div class="faq-list reveal">
+        <details open>
+          <summary>一定要有才艺才能报名吗？<span class="faq-plus"></span></summary>
+          <p>不是。节目报名欢迎唱歌、舞蹈、乐器、语言类、魔术、创意表演等各种形式；如果你只想出主意，不上台也完全可以，走「创意征集」就好。</p>
+        </details>
+        <details>
+          <summary>可以和同学一起报一个节目吗？<span class="faq-plus"></span></summary>
+          <p>可以。组队时只需在姓名栏填一位联系人的姓名，表演人数写实际人数，并在节目简介里写清搭档和分工。</p>
+        </details>
+        <details>
+          <summary>我的联系方式会被大家看到吗？<span class="faq-plus"></span></summary>
+          <p>不会。联系方式只有筹备组后台可见，不会出现在主页的节目预告里；节目入选并勾选同意公开后，主页只展示节目名称、类型、表演者姓名和节目简介。</p>
+        </details>
+        <details>
+          <summary>提交之后还能修改吗？<span class="faq-plus"></span></summary>
+          <p>页面暂不支持自己修改。需要调整节目名称、伴奏需求或创意内容，请尽快联系筹备组，由后台统一更新。</p>
+        </details>
+        <details>
+          <summary>伴奏、道具和设备要自己准备吗？<span class="faq-plus"></span></summary>
+          <p>在报名表的「伴奏 / 道具 / 设备需求」里写清楚，筹备组会据此统筹；具体安排以班级通知为准。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-wrap" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div class="cta-copy">
+          <p class="section-kicker light"><span>READY?</span> 就等你了</p>
+          <h2 id="ctaTitle">新年不等人，<br>舞台也不等。</h2>
+          <p>花三分钟填个表，让 2027 的开场多一点你的颜色。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-cream btn-lg" href="#join" data-tab-link="signup">报名节目<svg class="icon"><use href="assets/icons.svg#i-arrow"></use></svg></a>
+          <a class="btn btn-cta-outline btn-lg" href="#join" data-tab-link="idea"><svg class="icon"><use href="assets/icons.svg#i-spark"></use></svg>一键提创意</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="回到顶部">
+          <span class="brand-mark"><svg class="icon"><use href="assets/icons.svg#i-star"></use></svg></span>
+          <span class="brand-text"><strong>2027 元旦联欢会</strong><small>NEW YEAR GALA</small></span>
+        </a>
+        <p>把新年的第一束光，交给舞台。</p>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="#join" data-tab-link="signup">节目报名</a>
+        <a href="#join" data-tab-link="idea">创意征集</a>
+        <a href="#lineup">节目预告</a>
+        <a href="#guide">参与指南</a>
+        <a href="admin.html">管理入口</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 元旦联欢会筹备组</span>
+      <span>仅收集活动筹备所需信息，请勿填写无关个人隐私</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-dock" aria-label="快捷操作">
+  <a class="dock-btn dock-signup" href="#join" data-tab-link="signup"><svg class="icon"><use href="assets/icons.svg#i-mic"></use></svg>报名节目</a>
+  <a class="dock-btn dock-idea" href="#join" data-tab-link="idea"><svg class="icon"><use href="assets/icons.svg#i-bulb"></use></svg>提个创意</a>
+</div>
+
+<div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<script src="assets/cloud-config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
