@@ -556,9 +556,20 @@
       btn.textContent = '更新密码';
     }
   }
+  function getShareCode() {
+    var match = window.location.search.match(/[?&]sharecode=([^&#]+)/);
+    if (match) {
+      try { window.localStorage.setItem('gala_sharecode', match[1]); } catch (err) {}
+      return match[1];
+    }
+    try { return window.localStorage.getItem('gala_sharecode') || ''; } catch (err) { return ''; }
+  }
+
   function buildNotice() {
     var s = state.settings || DEFAULT_SETTINGS;
-    var homeUrl = window.location.origin + window.location.pathname.replace(/admin\.html$/i, '');
+    var share = getShareCode();
+    var baseUrl = window.location.origin + window.location.pathname.replace(/admin\.html$/i, '');
+    var homeUrl = baseUrl + (share ? '?sharecode=' + encodeURIComponent(share) : '');
     return '【' + s.event_name + ' · 节目征集】\n' +
       '舞台已经亮灯啦！\n' +
       '不管你想唱歌、跳舞、整活，还是只想贡献一个好玩的活动点子，都欢迎来填：\n' +
@@ -679,6 +690,10 @@
     });
   }
   function initAdmin() {
+    var share = getShareCode();
+    if (share) {
+      $$('a[href="./"]').forEach(function (a) { a.setAttribute('href', './?sharecode=' + encodeURIComponent(share)); });
+    }
     initLogin();
     initDashboardEvents();
     if (state.token) {
