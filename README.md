@@ -6,6 +6,15 @@
 - 筹备组后台：`admin.html`
 - 管理后台初始账号：`admin`，初始密码在交付消息中单独告知（请首次登录后立即在「活动设置」中修改）
 
+## 在线访问
+
+- 分享给同学的主站：<https://newyear-gala-95034.app.workbuddy.host/?sharecode=H5ECTZE6OA>
+- 筹备组后台：<https://newyear-gala-95034.app.workbuddy.host/admin.html?sharecode=H5ECTZE6OA>
+- GitHub 仓库：<https://github.com/imz-a/newyear-gala-2027>
+- GitHub Pages 入口：<https://imz-a.github.io/newyear-gala-2027/>（自动跳转到主站）
+
+> GitHub Pages 只能托管静态页面，WorkBuddy 云服务只信任已登记的主站域名，`github.io` 来源直接调用接口会被 CORS 拦截。因此 `main` 分支保存完整源码，`gh-pages` 分支放一个自动跳转入口，数据读写统一由主站和云服务完成。
+
 ## 功能
 
 **同学端（无需注册登录）**
