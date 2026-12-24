@@ -42,7 +42,7 @@ assets/
   cloud-config.js       云服务公开配置（endpoint / publishableKey）
   icons.svg / favicon.svg
   hero-gala.webp        主视觉插画（已压缩至约 180KB）
-db/                     已应用到云数据库的 RPC 函数 SQL 留档
+db/                     RPC 函数的初始 SQL 稿（线上版本对输入校验错误码做了优化）
 partials/               构建时拆分的 HTML / CSS / JS 片段（线上不引用，未纳入远程仓库）
 ```
 
